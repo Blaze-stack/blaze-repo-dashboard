@@ -1,0 +1,29 @@
+{
+  "events": [
+    {
+      "repo": "Blaze-stack/chainlog-anchor",
+      "type": "release",
+      "title": "Published v0.4.0 proof anchor",
+      "severity": "info",
+      "actor": "edie",
+      "timestamp": "2026-06-18T05:10:00Z",
+      "url": "https://github.com/Blaze-stack/chainlog-anchor/releases/tag/v0.4.0"
+    },
+    {
+      "repo": "Blaze-stack/repo-pulse-chainlog",
+      "type": "export",
+      "title": "SQLite export added to nightly pulse",
+      "severity": "info",
+      "actor": "repo-pulse",
+      "timestamp": "2026-06-17T22:04:00Z"
+    },
+    {
+      "repo": "Blaze-stack/chainlog-pages-publisher",
+      "type": "alert",
+      "title": "Open issue pressure crossed review threshold",
+      "severity": "warning",
+      "actor": "chainlog-alert-router",
+      "timestamp": "2026-06-17T15:45:00Z"
+    }
+  ]
+}

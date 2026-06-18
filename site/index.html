@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blaze Stack Repository Pulse</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__copy">
+      <p class="eyebrow">Blaze Stack Repository Pulse</p>
+      <h1>Blaze Stack Repository Pulse</h1>
+      <p class="lede">Local repo-pulse and Chainlog exports, summarized for GitHub Pages.</p>
+    </div>
+    <div class="hero__meta">
+      <span>Generated</span>
+      <strong>2026-06-18T12:42:20Z</strong>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="summary-grid" aria-label="Summary">
+      <article class="summary-card">
+        <span>Repositories</span>
+        <strong>3</strong>
+      </article>
+      <article class="summary-card">
+        <span>Stars</span>
+        <strong>88</strong>
+      </article>
+      <article class="summary-card">
+        <span>Open Issues</span>
+        <strong>36</strong>
+      </article>
+      <article class="summary-card">
+        <span>Chainlog Events</span>
+        <strong>3</strong>
+      </article>
+      <article class="summary-card">
+        <span>Average Health</span>
+        <strong>77.7</strong>
+      </article>
+      <article class="summary-card">
+        <span>Languages</span>
+        <strong>2</strong>
+      </article>
+    </section>
+
+    <section class="layout">
+      <div class="panel panel--wide">
+        <div class="panel__header">
+          <div>
+            <p class="eyebrow">Inventory</p>
+            <h2>Repository Index</h2>
+          </div>
+          <span id="repo-count" class="count">3 repos</span>
+        </div>
+        <div class="filters" aria-label="Repository filters">
+          <label>
+            <span>Search</span>
+            <input id="search-input" type="search" placeholder="Repo, topic, status, language">
+          </label>
+          <label>
+            <span>Language</span>
+            <select id="language-filter">
+              <option value="">All languages</option>
+              <option value="Python">Python</option>
+<option value="TypeScript">TypeScript</option>
+            </select>
+          </label>
+          <label>
+            <span>Status</span>
+            <select id="status-filter">
+              <option value="">All statuses</option>
+              <option value="healthy">healthy (1)</option>
+<option value="needs-attention">needs-attention (1)</option>
+<option value="watch">watch (1)</option>
+            </select>
+          </label>
+          <label>
+            <span>Health</span>
+            <select id="health-filter">
+              <option value="">All health</option>
+              <option value="strong">85+</option>
+              <option value="watch">70-84</option>
+              <option value="risk">Below 70</option>
+              <option value="unknown">Unknown</option>
+            </select>
+          </label>
+          <label>
+            <span>Sort</span>
+            <select id="sort-select">
+              <option value="stars">Stars</option>
+              <option value="issues">Open issues</option>
+              <option value="events">Chainlog events</option>
+              <option value="health">Health</option>
+              <option value="name">Name</option>
+            </select>
+          </label>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Repository</th>
+                <th>Language</th>
+                <th>Status</th>
+                <th>Health</th>
+                <th>Stars</th>
+                <th>Issues</th>
+                <th>Events</th>
+                <th>Updated</th>
+              </tr>
+            </thead>
+            <tbody id="repo-rows">
+              <tr>
+        <td>
+          <div class="repo-cell">
+            <a href="https://github.com/Blaze-stack/chainlog-anchor">Blaze-stack/chainlog-anchor</a>
+            <span>Anchors Chainlog proofs for repository activity.</span>
+          </div>
+        </td>
+        <td>Python</td>
+        <td><span class="pill">healthy</span></td>
+        <td>91</td>
+        <td>42</td>
+        <td>3</td>
+        <td>1</td>
+        <td>2026-06-18T04:20:00Z</td>
+      </tr>
+<tr>
+        <td>
+          <div class="repo-cell">
+            <a href="https://github.com/Blaze-stack/repo-pulse-chainlog">Blaze-stack/repo-pulse-chainlog</a>
+            <span>Exports repository pulse metrics into JSON and SQLite.</span>
+          </div>
+        </td>
+        <td>Python</td>
+        <td><span class="pill">watch</span></td>
+        <td>78</td>
+        <td>28</td>
+        <td>11</td>
+        <td>1</td>
+        <td>2026-06-17T21:12:00Z</td>
+      </tr>
+<tr>
+        <td>
+          <div class="repo-cell">
+            <strong>Blaze-stack/chainlog-pages-publisher</strong>
+            <span>Publishes Chainlog artifacts to GitHub Pages.</span>
+          </div>
+        </td>
+        <td>TypeScript</td>
+        <td><span class="pill">needs-attention</span></td>
+        <td>64</td>
+        <td>18</td>
+        <td>22</td>
+        <td>1</td>
+        <td>2026-06-15T11:30:00Z</td>
+      </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <aside class="stack">
+        <section class="panel">
+          <div class="panel__header">
+            <div>
+              <p class="eyebrow">Languages</p>
+              <h2>Mix</h2>
+            </div>
+          </div>
+          <div class="bars">
+            <div class="bar-row">
+          <div><strong>Python</strong><span>2 repos</span></div>
+          <div class="bar"><span style="width: 67%"></span></div>
+        </div>
+<div class="bar-row">
+          <div><strong>TypeScript</strong><span>1 repos</span></div>
+          <div class="bar"><span style="width: 33%"></span></div>
+        </div>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="panel__header">
+            <div>
+              <p class="eyebrow">Review</p>
+              <h2>Attention Queue</h2>
+            </div>
+          </div>
+          <div class="attention-list">
+            <article class="attention-item">
+        <strong>Blaze-stack/chainlog-pages-publisher</strong>
+        <span>Health below 70; High open issue count; Chainlog status requires review</span>
+      </article>
+          </div>
+        </section>
+      </aside>
+    </section>
+
+    <section class="panel">
+      <div class="panel__header">
+        <div>
+          <p class="eyebrow">Chainlog</p>
+          <h2>Recent Events</h2>
+        </div>
+      </div>
+      <div class="event-grid">
+        <article class="event-card">
+        <span class="pill">release</span>
+        <strong>Published v0.4.0 proof anchor</strong>
+        <span>Blaze-stack/chainlog-anchor - 2026-06-18T05:10:00Z</span>
+      </article>
+<article class="event-card">
+        <span class="pill">export</span>
+        <strong>SQLite export added to nightly pulse</strong>
+        <span>Blaze-stack/repo-pulse-chainlog - 2026-06-17T22:04:00Z</span>
+      </article>
+<article class="event-card">
+        <span class="pill">alert</span>
+        <strong>Open issue pressure crossed review threshold</strong>
+        <span>Blaze-stack/chainlog-pages-publisher - 2026-06-17T15:45:00Z</span>
+      </article>
+      </div>
+    </section>
+  </main>
+
+  <script id="dashboard-data" type="application/json">{"title":"Blaze Stack Repository Pulse","generated_at":"2026-06-18T12:42:20Z","summary":{"total_repositories":3,"total_stars":88,"total_forks":13,"open_issues":36,"chainlog_events":3,"average_health":77.7,"languages":2,"archived":0,"private":0,"status_counts":{"healthy":1,"needs-attention":1,"watch":1}},"languages":[{"language":"Python","repositories":2,"stars":70,"open_issues":14},{"language":"TypeScript","repositories":1,"stars":18,"open_issues":22}],"repositories":[{"name":"chainlog-anchor","owner":"Blaze-stack","description":"Anchors Chainlog proofs for repository activity.","language":"Python","stars":42,"forks":7,"open_issues":3,"watchers":0,"default_branch":"","license":"","homepage":"","url":"https://github.com/Blaze-stack/chainlog-anchor","topics":["chainlog","proofs","github"],"health_score":91.0,"chainlog_status":"healthy","chainlog_events":1,"last_commit_at":"2026-06-18T04:20:00Z","updated_at":"","archived":false,"private":false,"full_name":"Blaze-stack/chainlog-anchor","latest_event_at":"2026-06-18T05:10:00Z","latest_event_type":"release","attention_reasons":[]},{"name":"repo-pulse-chainlog","owner":"Blaze-stack","description":"Exports repository pulse metrics into JSON and SQLite.","language":"Python","stars":28,"forks":4,"open_issues":11,"watchers":0,"default_branch":"","license":"","homepage":"","url":"https://github.com/Blaze-stack/repo-pulse-chainlog","topics":["metrics","chainlog","dashboard"],"health_score":78.0,"chainlog_status":"watch","chainlog_events":1,"last_commit_at":"","updated_at":"2026-06-17T21:12:00Z","archived":false,"private":false,"full_name":"Blaze-stack/repo-pulse-chainlog","latest_event_at":"2026-06-17T22:04:00Z","latest_event_type":"export","attention_reasons":[]},{"name":"chainlog-pages-publisher","owner":"Blaze-stack","description":"Publishes Chainlog artifacts to GitHub Pages.","language":"TypeScript","stars":18,"forks":2,"open_issues":22,"watchers":0,"default_branch":"","license":"","homepage":"https://blaze-stack.github.io/chainlog-pages-publisher/","url":"","topics":["pages","publishing","chainlog"],"health_score":64.0,"chainlog_status":"needs-attention","chainlog_events":1,"last_commit_at":"2026-06-15T11:30:00Z","updated_at":"","archived":false,"private":false,"full_name":"Blaze-stack/chainlog-pages-publisher","latest_event_at":"2026-06-17T15:45:00Z","latest_event_type":"alert","attention_reasons":["Health below 70","High open issue count","Chainlog status requires review"]}],"recent_events":[{"repo":"Blaze-stack/chainlog-anchor","type":"release","title":"Published v0.4.0 proof anchor","timestamp":"2026-06-18T05:10:00Z","actor":"edie","severity":"info","url":"https://github.com/Blaze-stack/chainlog-anchor/releases/tag/v0.4.0","summary":""},{"repo":"Blaze-stack/repo-pulse-chainlog","type":"export","title":"SQLite export added to nightly pulse","timestamp":"2026-06-17T22:04:00Z","actor":"repo-pulse","severity":"info","url":"","summary":""},{"repo":"Blaze-stack/chainlog-pages-publisher","type":"alert","title":"Open issue pressure crossed review threshold","timestamp":"2026-06-17T15:45:00Z","actor":"chainlog-alert-router","severity":"warning","url":"","summary":""}],"attention":[{"name":"chainlog-pages-publisher","owner":"Blaze-stack","description":"Publishes Chainlog artifacts to GitHub Pages.","language":"TypeScript","stars":18,"forks":2,"open_issues":22,"watchers":0,"default_branch":"","license":"","homepage":"https://blaze-stack.github.io/chainlog-pages-publisher/","url":"","topics":["pages","publishing","chainlog"],"health_score":64.0,"chainlog_status":"needs-attention","chainlog_events":1,"last_commit_at":"2026-06-15T11:30:00Z","updated_at":"","archived":false,"private":false,"full_name":"Blaze-stack/chainlog-pages-publisher","latest_event_at":"2026-06-17T15:45:00Z","latest_event_type":"alert","attention_reasons":["Health below 70","High open issue count","Chainlog status requires review"]}]}</script>
+  <script src="assets/dashboard.js"></script>
+</body>
+</html>
